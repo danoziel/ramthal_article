@@ -18,7 +18,21 @@ Replication code for the paper. The scripts build the analysis datasets from the
 
 ### Data
 
-The data are available at: [REPOSITORY LINK / DOI — TO BE ADDED]
+The data are available at Harvard Dataverse: https://doi.org/10.7910/DVN/HCXNQL
+(currently a private draft, accessible to co-authors only; it will become public upon publication)
+
+**⚠️ Important – downloading the Stata files**
+
+The repository converts `.dta` files to a tab-delimited format for online display.
+
+When downloading `rmtl_baseline2016` and `rmtl_srvy22`, choose **Original File Format**.
+
+The tab-delimited version:
+- cannot be read by the R code (`haven::read_dta`)
+- does not include the variable and value labels needed in Stata
+
+The CSV files are not affected.
+
 
 | Dataset | Format | Size | Description |
 |---|---|---|---|
@@ -41,8 +55,7 @@ Household identifiers are random codes, and plot and household locations are enc
 - R packages: `haven`, `readr`, `tidyverse` (`dplyr`, `tidyr`, `stringr`, `purrr`, `tibble`), `readxl`, `rstatix`, `broom`, `data.table`, `fixest`, `sjPlot`
 
 ### How to run
-
-1. Download the data files from the repository listed above.
+1. Download the data files from the repository listed above (Stata files in **Original File Format**, see *Data*).
 2. Open `ramthal_article.Rproj` in RStudio.
 3. In `article_data_preparation.R`, set the file paths in the `SOURCE DATA` section to the location of the downloaded files.
 4. Run `article_data_preparation.R`.
