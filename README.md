@@ -25,7 +25,7 @@ The data are available at Harvard Dataverse: https://doi.org/10.7910/DVN/HCXNQL
 
 The repository converts `.dta` files to a tab-delimited format for online display.
 
-When downloading `rmtl_baseline2016` and `rmtl_srvy22`, choose **Original File Format**.
+When downloading `rmtl_baseline2016` and `rmtl_endline2022`, choose **Original File Format**.
 
 The tab-delimited version:
 - cannot be read by the R code (`haven::read_dta`)
@@ -37,8 +37,8 @@ The CSV files are not affected.
 | Dataset | Format | Size | Description |
 |---|---|---|---|
 | `rmtl_baseline2016` | Stata (.dta) | 11 MB | Baseline household survey (2016) |
-| `rmtl_srvy22` | Stata (.dta) | 36 MB | Endline household survey (2022) |
-| `ml18_irri_methods` | CSV | 27 KB | Midline survey (2018): irrigation methods |
+| `rmtl_endline2022` | Stata (.dta) | 36 MB | Endline household survey (2022) |
+| `rmtl_midline2018_irrigation` | CSV | 27 KB | Midline survey (2018): irrigation methods |
 | `ramthal_interviews_2024` | CSV | 14 KB | Follow-up interviews (2024) |
 | `rmtl_16_18_22_sample` | CSV | 68 KB | Sample households across survey rounds (2016, 2018, 2022) |
 | `list_crop` | CSV | 3 KB | Crop codes and crop classification |
