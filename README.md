@@ -1,14 +1,14 @@
-# Can Centralized Irrigation Projects Enhance Farmers' Economic and Social Resilience? Evidence from Karnataka, India
+## Can Centralized Irrigation Projects Enhance Farmers' Economic and Social Resilience? Evidence from Karnataka, India
 
 Replication code for the paper. The scripts build the analysis datasets from the survey, interview and remote-sensing data, and reproduce the tables, figures and statistics reported in the paper.
 
-## Authors and citation
+### Authors and citation
 
 **Authors:** [TO BE ADDED]
 
 **Paper status / citation:** [TO BE ADDED]
 
-## Repository contents
+### Repository contents
 
 | File | Description |
 |---|---|
@@ -16,7 +16,7 @@ Replication code for the paper. The scripts build the analysis datasets from the
 | `article_data_result.R` | Uses the data frames created by the preparation script to produce all results reported in the paper. |
 | `ramthal_article.Rproj` | RStudio project file. |
 
-## Data
+### Data
 
 The data are available at: [REPOSITORY LINK / DOI — TO BE ADDED]
 
@@ -29,18 +29,18 @@ The data are available at: [REPOSITORY LINK / DOI — TO BE ADDED]
 | `rmtl_16_18_22_sample` | CSV | 68 KB | Sample households across survey rounds (2016, 2018, 2022) |
 | `list_crop` | CSV | 3 KB | Crop codes and crop classification |
 | `ramthal_distance_boundary_outlets_plots` | CSV | 90 KB | Distances of plots from the project boundary and from water outlets |
-| `ramthal_landsat_8_pixel_database` | CSV | ~330 MB | Landsat 8 pixel-level vegetation indices (NDVI, GVF) |
+| `ramthal_landsat_8_pixel_database` | CSV | 330,000 MB | Landsat 8 pixel-level vegetation indices (NDVI, GVF) |
 
 **Note:** `ramthal_landsat_8_pixel_database` is needed only for the NDVI regressions in the *Barriers to implementation* section. All other results can be reproduced without it.
 
 Household identifiers are random codes, and plot and household locations are encoded. The data contain no directly identifying information.
 
-## Requirements
+### Requirements
 
 - R 4.6.2
 - R packages: `haven`, `readr`, `tidyverse` (`dplyr`, `tidyr`, `stringr`, `purrr`, `tibble`), `readxl`, `rstatix`, `broom`, `data.table`, `fixest`, `sjPlot`
 
-## How to run
+### How to run
 
 1. Download the data files from the repository listed above.
 2. Open `ramthal_article.Rproj` in RStudio.
@@ -48,7 +48,7 @@ Household identifiers are random codes, and plot and household locations are enc
 4. Run `article_data_preparation.R`.
 5. Run `article_data_result.R` **in the same R session**. The results script does not read files; it uses the data frames created in step 4.
 
-## Map of results
+### Map of results
 
 The sections of `article_data_result.R` follow the structure of the paper:
 
@@ -62,6 +62,6 @@ The sections of `article_data_result.R` follow the structure of the paper:
 | Barriers to implementation | Water supply, infrastructure damage, on-field pipe reconfiguration; proximity to water outlets; NDVI regressions |
 | Information, extension and perception | Chapter 4.2.1 |
 
-## License
+### License
 
 [TO BE ADDED]
