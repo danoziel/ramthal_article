@@ -2,12 +2,6 @@
 
 Replication code for the paper. The scripts build the analysis datasets from the survey, interview and remote-sensing data, and reproduce the tables, figures and statistics reported in the paper.
 
-### Authors and citation
-
-**Authors:** [TO BE ADDED]
-
-**Paper status / citation:** [TO BE ADDED]
-
 ### Repository contents
 
 | File | Description |
