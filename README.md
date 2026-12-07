@@ -43,9 +43,9 @@ The CSV files are not affected.
 | `rmtl_16_18_22_sample` | CSV | 68 KB | Sample households across survey rounds (2016, 2018, 2022) |
 | `list_crop` | CSV | 3 KB | Crop codes and crop classification |
 | `ramthal_distance_boundary_outlets_plots` | CSV | 90 KB | Distances of plots from the project boundary and from water outlets |
-| `ramthal_landsat_8_pixel_database` | CSV | 330,000 MB | Landsat 8 pixel-level vegetation indices (NDVI, GVF) |
+| `ramthal_landsat_8_pixel_database` | CSV | 223,600 MB | Landsat 8 pixel-level vegetation indices (NDVI, GVF) |
 
-**Note:** `ramthal_landsat_8_pixel_database` is needed only for the NDVI regressions in the *Barriers to implementation* section. All other results can be reproduced without it.
+**Note:** `ramthal_landsat_8_pixel_database` is a large file, but it is needed only for the NDVI regressions in the *Barriers to implementation* section. All other results can be reproduced without it.
 
 Household identifiers are random codes, and plot and household locations are encoded. The data contain no directly identifying information.
 
